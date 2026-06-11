@@ -1,0 +1,255 @@
+question,difficulty
+"What is Artificial Intelligence?",Easy
+"What is Machine Learning?",Easy
+"What is the difference between AI and ML?",Easy
+"What is a dataset in machine learning?",Easy
+"What is supervised learning?",Easy
+"What is unsupervised learning?",Easy
+"What is reinforcement learning?",Easy
+"What is a neural network?",Easy
+"What is deep learning?",Easy
+"What is a training set?",Easy
+"What is a test set?",Easy
+"What is a label in supervised learning?",Easy
+"What is a feature in machine learning?",Easy
+"What is classification in ML?",Easy
+"What is regression in ML?",Easy
+"What is clustering?",Easy
+"What is overfitting?",Easy
+"What is underfitting?",Easy
+"What is a decision tree?",Easy
+"What is the purpose of a validation set?",Easy
+"What is a model in machine learning?",Easy
+"What is an algorithm in AI?",Easy
+"What is data preprocessing?",Easy
+"What is normalization in ML?",Easy
+"What is a hyperparameter?",Easy
+"What is accuracy in ML models?",Easy
+"What is the difference between AI and Data Science?",Easy
+"What is Natural Language Processing?",Easy
+"What is Computer Vision?",Easy
+"What is a chatbot?",Easy
+"What is a recommendation system?",Easy
+"What is sentiment analysis?",Easy
+"What is image recognition?",Easy
+"What is speech recognition?",Easy
+"What is a training algorithm?",Easy
+"What is a prediction in ML?",Easy
+"What is a binary classification problem?",Easy
+"What is a multi-class classification problem?",Easy
+"What is data splitting in ML?",Easy
+"What is feature extraction?",Easy
+"What is a loss function?",Easy
+"What is an optimizer in deep learning?",Easy
+"What is epoch in neural network training?",Easy
+"What is batch size in ML?",Easy
+"What is a sample in a dataset?",Easy
+"What is the role of data in machine learning?",Easy
+"What is a categorical variable?",Easy
+"What is a numerical variable?",Easy
+"What is missing data in a dataset?",Easy
+"What is data augmentation?",Easy
+"What is the difference between supervised and unsupervised learning?",Medium
+"Explain the bias-variance tradeoff.",Medium
+"What is gradient descent and how does it work?",Medium
+"What is a confusion matrix?",Medium
+"What is precision and recall?",Medium
+"What is the F1 score?",Medium
+"Explain how a Random Forest algorithm works.",Medium
+"What is cross-validation and why is it used?",Medium
+"What is regularization in machine learning?",Medium
+"What is the difference between L1 and L2 regularization?",Medium
+"What is a convolutional neural network (CNN)?",Medium
+"What is a recurrent neural network (RNN)?",Medium
+"What is transfer learning?",Medium
+"What is the vanishing gradient problem?",Medium
+"What is the difference between bagging and boosting?",Medium
+"What is K-Means clustering?",Medium
+"What is Principal Component Analysis (PCA)?",Medium
+"What is a support vector machine (SVM)?",Medium
+"What is the purpose of an activation function in neural networks?",Medium
+"What is the sigmoid activation function?",Medium
+"What is the ReLU activation function?",Medium
+"What is dropout in neural networks?",Medium
+"What is batch normalization?",Medium
+"What is a hyperparameter tuning?",Medium
+"What is the difference between a generative and discriminative model?",Medium
+"What is K-Nearest Neighbors (KNN) algorithm?",Medium
+"What is Naive Bayes classifier?",Medium
+"What is logistic regression?",Medium
+"What is linear regression?",Medium
+"What is the ROC curve?",Medium
+"What is AUC score?",Medium
+"What is an ensemble method?",Medium
+"What is feature selection?",Medium
+"What is dimensionality reduction?",Medium
+"What is a learning rate in gradient descent?",Medium
+"What is stochastic gradient descent (SGD)?",Medium
+"What is mini-batch gradient descent?",Medium
+"What is the Adam optimizer?",Medium
+"What is early stopping in ML training?",Medium
+"What is a generative adversarial network (GAN)?",Medium
+"What is an autoencoder?",Medium
+"What is word embedding in NLP?",Medium
+"What is Word2Vec?",Medium
+"What is TF-IDF?",Medium
+"What is tokenization in NLP?",Medium
+"What is stop word removal?",Medium
+"What is lemmatization?",Medium
+"What is stemming in NLP?",Medium
+"What is object detection in computer vision?",Medium
+"What is image segmentation?",Medium
+"What is a Transformer model?",Medium
+"What is BERT in NLP?",Medium
+"What is the difference between LSTM and GRU?",Medium
+"What is a time series in ML?",Medium
+"What is anomaly detection?",Medium
+"What is association rule learning?",Medium
+"What is the Apriori algorithm?",Medium
+"What is a recommendation engine?",Medium
+"What is collaborative filtering?",Medium
+"What is content-based filtering?",Medium
+"What is a knowledge graph?",Medium
+"What is the difference between online and offline learning?",Medium
+"What is active learning in ML?",Medium
+"What is semi-supervised learning?",Medium
+"What is self-supervised learning?",Medium
+"What is explainable AI (XAI)?",Medium
+"What is model interpretability?",Medium
+"What is data imbalance and how do you handle it?",Medium
+"What is SMOTE?",Medium
+"What is a pipeline in ML?",Medium
+"What is feature engineering?",Medium
+"What is one-hot encoding?",Medium
+"What is label encoding?",Medium
+"What is a heatmap in data analysis?",Medium
+"What is correlation in ML features?",Medium
+"What is multicollinearity?",Medium
+"What is a kernel in SVM?",Medium
+"What is the difference between parametric and non-parametric models?",Medium
+"What is the elbow method in K-Means clustering?",Medium
+"What is silhouette score?",Medium
+"What is DBSCAN clustering?",Medium
+"What is hierarchical clustering?",Medium
+"What is the difference between hard and soft margin in SVM?",Medium
+"Derive the backpropagation algorithm and explain each step mathematically.",Hard
+"Explain the mathematics behind Support Vector Machines including kernel tricks.",Hard
+"What is the VC dimension and how does it relate to model generalization?",Hard
+"Explain the attention mechanism in Transformer models mathematically.",Hard
+"What is the difference between LSTM and GRU architectures and when would you use each?",Hard
+"Explain Generative Adversarial Networks (GANs) and the challenges in training them.",Hard
+"What is the mathematical formulation of the Expectation-Maximization (EM) algorithm?",Hard
+"Explain how Variational Autoencoders (VAEs) differ from standard autoencoders mathematically.",Hard
+"What are the theoretical foundations of Reinforcement Learning including Bellman equations?",Hard
+"Explain the No Free Lunch theorem and its implications for machine learning model selection.",Hard
+"What is the mathematical derivation of the gradient descent update rule?",Hard
+"Explain the theory behind Bayesian neural networks.",Hard
+"What is the Rademacher complexity and how is it used in learning theory?",Hard
+"Derive the loss function for logistic regression from maximum likelihood estimation.",Hard
+"Explain the PAC learning framework and its significance.",Hard
+"What is the Kolmogorov complexity and its relevance to machine learning?",Hard
+"Explain the theoretical basis of kernel methods in machine learning.",Hard
+"What is the mathematical foundation of the Random Forest feature importance calculation?",Hard
+"Explain the convergence proof of gradient descent for convex functions.",Hard
+"What are the mathematical properties of the softmax function and its gradient?",Hard
+"Explain the InfoGAN architecture and its information-theoretic objectives.",Hard
+"What is the Wasserstein distance and why is it used in Wasserstein GANs?",Hard
+"Explain the REINFORCE algorithm and policy gradient methods mathematically.",Hard
+"What is the mathematical formulation of Q-learning and its convergence conditions?",Hard
+"Explain the theory behind meta-learning and few-shot learning.",Hard
+"What is the Neural Tangent Kernel (NTK) and what does it reveal about deep learning?",Hard
+"Explain the mathematical basis of t-SNE for dimensionality reduction.",Hard
+"What is the Fisher information matrix and its role in natural gradient descent?",Hard
+"Explain the architecture and training objective of BERT in detail.",Hard
+"What is the mathematical derivation of the EM algorithm for Gaussian Mixture Models?",Hard
+"Explain mode collapse in GANs and techniques to address it mathematically.",Hard
+"What is the relationship between mutual information and representation learning?",Hard
+"Explain the theoretical guarantees of AdaBoost as a margin maximizer.",Hard
+"What is the Vapnik-Chervonenkis theory and its implications for deep learning?",Hard
+"Explain the double descent phenomenon in modern machine learning models.",Hard
+"What is lottery ticket hypothesis and its implications for neural network pruning?",Hard
+"Explain the mathematical formulation of causal inference in machine learning.",Hard
+"What is the theoretical basis of contrastive learning methods like SimCLR?",Hard
+"Explain the architecture of Vision Transformers (ViT) and how they differ from CNNs.",Hard
+"What is the mathematical foundation of graph neural networks (GNNs)?",Hard
+"Explain the sharpness-aware minimization (SAM) optimizer and its theoretical motivation.",Hard
+"What is neural architecture search (NAS) and what optimization techniques does it use?",Hard
+"Explain the role of entropy regularization in maximum entropy reinforcement learning.",Hard
+"What is implicit bias of gradient descent in overparameterized neural networks?",Hard
+"Explain the theoretical analysis of dropout as a regularization technique.",Hard
+"What is the connection between deep learning and kernel methods via infinite-width networks?",Hard
+"Explain the mathematical principles behind federated learning and its privacy guarantees.",Hard
+"What is the theoretical basis of data poisoning attacks on machine learning models?",Hard
+"Explain the architecture and training of GPT models including positional encoding.",Hard
+"What is the mathematical formulation of optimal transport in machine learning?",Hard
+"Explain the convergence analysis of Adam optimizer and its limitations.",Hard
+"What is a perceptron in neural networks?",Easy
+"What is the difference between classification and regression?",Easy
+"What is a confusion matrix used for?",Easy
+"What is the purpose of feature scaling?",Easy
+"What is a null value in a dataset?",Easy
+"What is the difference between structured and unstructured data?",Easy
+"What is a bias term in a neural network?",Easy
+"What is an inference in machine learning?",Easy
+"What is model deployment?",Easy
+"What is a benchmark dataset in ML?",Easy
+"What is MNIST dataset?",Easy
+"What is ImageNet dataset?",Easy
+"What is a baseline model?",Easy
+"What is the curse of dimensionality?",Easy
+"What is data visualization in ML?",Easy
+"What is a scatter plot used for in ML?",Easy
+"What is the mean squared error (MSE)?",Medium
+"What is the mean absolute error (MAE)?",Medium
+"What is the difference between MSE and MAE?",Medium
+"What is cross-entropy loss?",Medium
+"What is the Huber loss function?",Medium
+"What is the difference between a shallow and deep neural network?",Medium
+"What is pooling in CNNs?",Medium
+"What is max pooling vs average pooling?",Medium
+"What is padding in convolutional layers?",Medium
+"What is stride in a convolutional layer?",Medium
+"What is a fully connected layer in a neural network?",Medium
+"What is the difference between GAN and VAE?",Medium
+"What is zero-shot learning?",Medium
+"What is few-shot learning?",Medium
+"What is a pre-trained model?",Medium
+"What is fine-tuning in transfer learning?",Medium
+"What is model compression?",Medium
+"What is knowledge distillation?",Medium
+"What is quantization in ML models?",Medium
+"What is pruning in neural networks?",Medium
+"What is a residual network (ResNet)?",Medium
+"What is VGG network architecture?",Medium
+"What is the Inception architecture?",Medium
+"What is EfficientNet?",Medium
+"What is GPT and how does it work?",Medium
+"What is the difference between GPT and BERT?",Medium
+"What is a language model?",Medium
+"What is perplexity in NLP?",Medium
+"What is named entity recognition (NER)?",Medium
+"What is part-of-speech tagging?",Medium
+"What is dependency parsing?",Medium
+"What is coreference resolution in NLP?",Medium
+"What is machine translation?",Medium
+"What is sequence-to-sequence learning?",Medium
+"Explain the theoretical connection between SVMs and logistic regression.",Hard
+"What is the mathematical derivation of PCA using eigendecomposition?",Hard
+"Explain the mathematical basis of DBSCAN clustering algorithm.",Hard
+"What is the theoretical analysis of K-Means clustering convergence?",Hard
+"Explain the architecture and training of diffusion models mathematically.",Hard
+"What is the score matching objective and its role in generative models?",Hard
+"Explain the mathematical formulation of normalizing flows.",Hard
+"What is the energy-based model framework in deep learning?",Hard
+"Explain the theory behind neural ordinary differential equations (Neural ODEs).",Hard
+"What is the mathematical basis of graph attention networks (GAT)?",Hard
+"Explain the theoretical guarantees of XGBoost as a gradient boosting method.",Hard
+"What is the connection between information theory and machine learning?",Hard
+"Explain the mathematical derivation of the variational lower bound (ELBO).",Hard
+"What is the Gromov-Wasserstein distance and its use in ML?",Hard
+"Explain the theory behind distributional semantics in NLP.",Hard
+"What is the mathematical formulation of multi-task learning?",Hard
+"Explain the role of Lipschitz continuity in training stable neural networks.",Hard
+"What is the convergence analysis of stochastic gradient descent (SGD)?",Hard
+"Explain the theoretical basis of curriculum learning.",Hard
+"What is the mathematical formulation of continual learning and catastrophic forgetting?",Hard
